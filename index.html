@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KARA Farms - Nature in every drop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .banner {
+            position: relative;
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+        }
+
+            .banner img {
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                opacity: 0;
+                animation: slide 15s infinite;
+            }
+
+                .banner img:nth-child(1) {
+                    animation-delay: 0s;
+                }
+
+                .banner img:nth-child(2) {
+                    animation-delay: 5s;
+                }
+
+                .banner img:nth-child(3) {
+                    animation-delay: 10s;
+                }
+
+        @keyframes slide {
+            0%,40%,100% {
+                opacity: 0;
+            }
+
+            10%,30% {
+                opacity: 1;
+            }
+        }
+
+        header {
+            background: #f1c40f;
+            color: #000;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav {
+            background: #333;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+
+            nav a {
+                color: #fff;
+                margin: 0 15px;
+                text-decoration: none;
+            }
+
+        .hero {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .container {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .products, .gallery-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .product, .gallery-item {
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            padding: 20px;
+            width: 250px;
+            margin: 10px;
+            text-align: center;
+        }
+
+            .product button {
+                background: #27ae60;
+                color: #fff;
+                border: none;
+                padding: 10px 20px;
+                cursor: pointer;
+                border-radius: 5px;
+                font-weight: bold;
+                transition: 0.3s;
+            }
+
+                .product button:hover {
+                    background: #2ecc71;
+                }
+
+        .contact {
+            background: #f9f9f9;
+            padding: 30px 20px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .logo img {
+            height: 70px;
+        }
+
+        .product-img, .gallery-item img {
+            height: 200px;
+            object-fit: contain;
+            width: 100%;
+        }
+
+        .gallery-item video {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* Contact Section Layout */
+        .contact-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 30px;
+            max-width: 1000px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .contact-info {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .contact-form {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        form {
+            width: 100%;
+        }
+
+            form input, form textarea {
+                width: 100%;
+                padding: 10px;
+                margin: 10px 0;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+
+            form button {
+                background: #27ae60;
+                color: #fff;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+
+                form button:hover {
+                    background: #2ecc71;
+                }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <h1>KARA Farms</h1>
+                <p>Nature in every drop</p>
+            </div>
+            <div class="logo"><img src="contents/logo.png" alt="KARA Farms Logo" /></div>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#about">Home</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="banner">
+        <img src="contents/banner1.jpg">
+        <img src="contents/banner2.jpg">
+        <img src="contents/banner3.jpeg">
+        <img src="contents/banner4.jpg">
+        <img src="contents/banner5.png">
+    </div>
+
+    <section class="hero">
+        <h2>Pure and unrefined, just the way nature intended. Taste the difference with our 100% pure mustard oil.<br>"DIRECT FROM FARMS"</h2>
+    </section>
+
+    <div class="container" id="about">
+        <h2>About Us</h2>
+        <p>We bring you pure, cold-pressed mustard oil straight from our farms in India. Our oil is unfiltered, chemical-free, and full of flavor and health benefits.</p>
+    </div>
+
+    <div class="container" id="products">
+        <h2>Our Products</h2>
+        <div class="products">
+            <div class="product">
+                <img src="contents/1litre.png" alt="1 Litre Mustard Oil" class="product-img" />
+                <h3>1L Yellow Mustered Oil</h3>
+                <p>Rs 260</p>
+                <button onclick="window.location.href='https://wa.me/918851546602?text=I want to order 1L yellow mustard oil'">Order via WhatsApp</button>
+            </div>
+            <div class="product">
+                <img src="contents/5-litre.jpg" alt="5 Litre Mustard Oil" class="product-img" />
+                <h3>5L Yellow Mustered Oil</h3>
+                <p>Rs 1250</p>
+                <button onclick="window.location.href='https://wa.me/918851546602?text=I want to order 5L yellow mustard oil'">Order via WhatsApp</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Section -->
+    <div class="container" id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+            <!-- Photos -->
+            <div class="gallery-item"><img src="contents/image1.jpg" alt="Farm View"></div>
+            <div class="gallery-item"><img src="contents/image2.jpg" alt="Mustard Field"></div>
+            <div class="gallery-item"><img src="contents/logo.png" alt="KARA Farms Logo"></div>
+
+            <!-- Videos -->
+            <div class="gallery-item">
+                <video controls width="100%" height="200">
+                    <source src="contents/video1.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="gallery-item">
+                <video controls width="100%" height="200">
+                    <source src="contents/video1.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="gallery-item">
+                <video controls width="100%" height="200">
+                    <source src="contents/video1.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="testimonials">
+        <h2>What Our Customers Say</h2>
+        <div class="products">
+            <div class="product"><p>"This mustard oil reminds me of what my grandmother used to cook with. Pure and aromatic!"</p><strong>- Ramesh, Delhi</strong></div>
+            <div class="product"><p>"Best cold-pressed oil I’ve found so far. Great quality and fast delivery!"</p><strong>- Priya, Jaipur</strong></div>
+            <div class="product"><p>"Loved the rich flavor and health benefits. I order regularly for my whole family."</p><strong>- Anil, Mumbai</strong></div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 style="text-align:center;">Contact Us</h2>
+        <div class="contact-row">
+            <!-- Info -->
+            <div class="contact-info">
+                <p><strong>Phone:</strong> +91-918851546602</p>
+                <p><strong>Email:</strong> karafarm2025@gmail.com</p>
+                <p><strong>Location:</strong> India</p>
+            </div>
+            <!-- Form -->
+            <div class="contact-form">
+                <form action="mailto:karafarm2025@gmail.com" method="post" enctype="text/plain">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="tel" name="mobile" placeholder="Your Mobile Number" pattern="[0-9]{10}" required>
+                    <textarea name="address" rows="3" placeholder="Your Address" required></textarea>
+                    <textarea name="remarks" rows="4" placeholder="Your Remarks / Message"></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Pure Mustard Oil. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
